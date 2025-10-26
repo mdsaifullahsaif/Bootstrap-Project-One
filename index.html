@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoping Project</title>
+    <!--Bootsrap icon CDN link-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--Bootsrap CSS CDN link-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="bg-light">
+  <!--Please see below Bootstrap Navber -->
+       <nav class="navbar navbar-expand-lg bg-danger">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white fs-4" href="#">BT Shop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 me-5 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Products</a>
+        </li>
+                <li class="nav-item">
+          <a class="nav-link text-white" href="#">Contact Us</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            More
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-primary text-white" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!--Carousel/ Slideshow-->
+<header class="mb-5">
+  <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="1000">
+      <img src="photo/12.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item" data-bs-interval="1000">
+      <img src="photo/10.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item" data-bs-interval="1000">
+      <img src="photo/small.jpg" class="d-block w-100" alt="...">
+    </div>
+        <div class="carousel-item" data-bs-interval="1000">
+      <img src="photo/10.jpg" class="d-block w-100" alt="...">
+    </div>
+        <div class="carousel-item" data-bs-interval="1000">
+      <img src="photo/small.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</header>
+<main>
+<section class="container mt-5">
+  <div class="row">
+         <div class="col-lg-5">
+            <img src="photo/1.jpg" class="img-fluid" alt="">
+         </div>
+    <div class="col-lg-7">
+      <div class="row">
+        <div class="col-md-4">
+            <div class="card border-0">
+               <img src="photo/small.jpg" class="card-img-top" alt="...">
+                 <div class="card-body">
+                   <p class="card-text text-secondary">Camera 1</p>
+                    <div class="d-flex justify-content-between">
+                    <span class="text-primary">1 no p </span>
+                    <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i>
+                   </span>
+                    </div>
+                 </div>
+            </div>
+        </div>
+       <div class="col-md-4">
+            <div class="card border-0">
+               <img src="photo/small.jpg" class="card-img-top" alt="...">
+                 <div class="card-body ">
+                    <p class="card-text text-secondary">Camera 1</p>
+                    <div class="d-flex justify-content-between">
+                    <span>2 no p </span>
+                    <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i>
+                   </span>
+                    </div>
+                 </div>
+            </div>
+        </div>
+               <div class="col-md-4">
+            <div class="card border-0">
+               <img src="photo/small.jpg" class="card-img-top" alt="...">
+                 <div class="card-body ">
+                    <p class="card-text text-secondary">Camera 1</p>
+                    <div class="d-flex justify-content-between">
+                    <span>3 no p </span>
+                    <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i>
+                   </span>
+                    </div>
+                 </div>
+            </div>
+        </div>
+          <div class="col-md-4">
+            <div class="card border-0">
+               <img src="photo/4.jpg" class="card-img-top" alt="...">
+                 <div class="card-body ">
+                   <p class="card-text text-secondary">Camera 1</p>
+                    <div class="d-flex justify-content-between">
+                    <span>4 no p </span>
+                    <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i>
+                   </span>
+                    </div>
+                 </div>
+            </div>
+        </div>
+            <div class="col-md-4">
+            <div class="card border-0">
+               <img src="photo/4.jpg" class="card-img-top" alt="...">
+                 <div class="card-body ">
+                   <p class="card-text text-secondary">Camera 1</p>
+                    <div class="d-flex justify-content-between">
+                    <span>5 no p </span>
+                    <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i>
+                   </span>
+                    </div>
+                 </div>
+            </div>
+        </div>
+           <div class="col-md-4">
+            <div class="card border-0">
+               <img src="photo/4.jpg" class="card-img-top" alt="...">
+                 <div class="card-body ">
+                    <p class="card-text text-secondary">Camera 1</p>
+                    <div class="d-flex justify-content-between">
+                    <span>6 no p </span>
+                    <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i>
+                   </span>
+                    </div>
+                 </div>
+            </div>
+        </div>
+  </div>
+</section>
+<section class="container">
+  <div class="text-center my-5">
+    <p class="h4"> Trending products</p>
+  </div>
+  <div class="row">
+    <div class="col-md-3 shadow py-3">
+       <div class="justify-content-between d-flex">
+         <span class="bg-danger px-3 rounded text-white"> Sale</span>
+         <span class="text-danger"><i class="bi bi-code"></i> Compare </span>
+       </div>
+       <img src="photo/4.jpg" class="img-fluid" alt="">
+       <span class="text-secondary">HeadPhone</span>
+       <p class="h6">Wireless Bluetooth HeadPhone</p>
+       <div class="d-flex justify-content-between">
+        <span class="text-primary"> $100</span>
+            <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+       </div>
+       <div>
+        <button class="btn btn-danger w-100 my-4"><i class="bi bi-cart2"></i>Add to Cart</button>
+        <a href="#" class="btn btn-outline-secondary w-100">Quick View</a>
+       </div>
+    </div>
+
+
+
+    <div class="col-md-3 shadow py-3">
+       <div class="justify-content-between d-flex">
+         <span class="bg-danger px-3 rounded text-white"> Sale</span>
+         <span class="text-danger"><i class="bi bi-code"></i> Compare </span>
+       </div>
+       <img src="photo/4.jpg" class="img-fluid" alt="">
+       <span class="text-secondary">HeadPhone</span>
+       <p class="h6">Wireless Bluetooth HeadPhone</p>
+       <div class="d-flex justify-content-between">
+        <span class="text-primary"> $100</span>
+            <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+       </div>
+       <div>
+        <button class="btn btn-danger w-100 my-4"><i class="bi bi-cart2"></i>Add to Cart</button>
+        <a href="#" class="btn btn-outline-secondary w-100">Quick View</a>
+       </div>
+    </div>
+
+
+    <div class="col-md-3 shadow py-3">
+       <div class="justify-content-between d-flex">
+         <span class="bg-danger px-3 rounded text-white"> Sale</span>
+         <span class="text-danger"><i class="bi bi-code"></i> Compare </span>
+       </div>
+       <img src="photo/4.jpg" class="img-fluid" alt="">
+       <span class="text-secondary">HeadPhone</span>
+       <p class="h6">Wireless Bluetooth HeadPhone</p>
+       <div class="d-flex justify-content-between">
+        <span class="text-primary"> $100</span>
+            <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+       </div>
+       <div>
+        <button class="btn btn-danger w-100 my-4"><i class="bi bi-cart2"></i>Add to Cart</button>
+        <a href="#" class="btn btn-outline-secondary w-100">Quick View</a>
+       </div>
+    </div>
+
+
+    <div class="col-md-3 shadow py-3">
+       <div class="justify-content-between d-flex">
+         <span class="bg-danger px-3 rounded text-white"> Sale</span>
+         <span class="text-danger"><i class="bi bi-code"></i> Compare </span>
+       </div>
+       <img src="photo/4.jpg" class="img-fluid" alt="">
+       <span class="text-secondary">HeadPhone</span>
+       <p class="h6">Wireless Bluetooth HeadPhone</p>
+       <div class="d-flex justify-content-between">
+        <span class="text-primary"> $100</span>
+            <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+       </div>
+       <div>
+        <button class="btn btn-danger w-100 my-4"><i class="bi bi-cart2"></i>Add to Cart</button>
+        <a href="#" class="btn btn-outline-secondary w-100">Quick View</a>
+       </div>
+    </div>
+
+
+    <div class="col-md-3 shadow py-3 mt-4">
+       <div class="justify-content-between d-flex">
+         <span class="bg-danger px-3 rounded text-white"> Sale</span>
+         <span class="text-danger"><i class="bi bi-code"></i> Compare </span>
+       </div>
+       <img src="photo/4.jpg" class="img-fluid" alt="">
+       <span class="text-secondary">HeadPhone</span>
+       <p class="h6">Wireless Bluetooth HeadPhone</p>
+       <div class="d-flex justify-content-between">
+        <span class="text-primary"> $100</span>
+            <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+       </div>
+       <div>
+        <button class="btn btn-danger w-100 my-4"><i class="bi bi-cart2"></i>Add to Cart</button>
+        <a href="#" class="btn btn-outline-secondary w-100">Quick View</a>
+       </div>
+    </div>
+
+    <div class="col-md-3 shadow py-3 mt-4">
+       <div class="justify-content-between d-flex">
+         <span class="bg-danger px-3 rounded text-white"> Sale</span>
+         <span class="text-danger"><i class="bi bi-code"></i> Compare </span>
+       </div>
+       <img src="photo/4.jpg" class="img-fluid" alt="">
+       <span class="text-secondary">HeadPhone</span>
+       <p class="h6">Wireless Bluetooth HeadPhone</p>
+       <div class="d-flex justify-content-between">
+        <span class="text-primary"> $100</span>
+            <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+       </div>
+       <div>
+        <button class="btn btn-danger w-100 my-4"><i class="bi bi-cart2"></i>Add to Cart</button>
+        <a href="#" class="btn btn-outline-secondary w-100">Quick View</a>
+       </div>
+    </div>
+
+    <div class="col-md-3 shadow py-3 mt-4">
+       <div class="justify-content-between d-flex">
+         <span class="bg-danger px-3 rounded text-white"> Sale</span>
+         <span class="text-danger"><i class="bi bi-code"></i> Compare </span>
+       </div>
+       <img src="photo/4.jpg" class="img-fluid" alt="">
+       <span class="text-secondary">HeadPhone</span>
+       <p class="h6">Wireless Bluetooth HeadPhone</p>
+       <div class="d-flex justify-content-between">
+        <span class="text-primary"> $100</span>
+            <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+       </div>
+       <div>
+        <button class="btn btn-danger w-100 my-4"><i class="bi bi-cart2"></i>Add to Cart</button>
+        <a href="#" class="btn btn-outline-secondary w-100">Quick View</a>
+       </div>
+    </div>
+
+
+    <div class="col-md-3 shadow py-3 mt-4">
+       <div class="justify-content-between d-flex">
+         <span class="bg-danger px-3 rounded text-white"> Sale</span>
+         <span class="text-danger"><i class="bi bi-code"></i> Compare </span>
+       </div>
+       <img src="photo/4.jpg" class="img-fluid" alt="">
+       <span class="text-secondary">HeadPhone</span>
+       <p class="h6">Wireless Bluetooth HeadPhone</p>
+       <div class="d-flex justify-content-between">
+        <span class="text-primary"> $100</span>
+            <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+       </div>
+       <div>
+        <button class="btn btn-danger w-100 my-4"><i class="bi bi-cart2"></i>Add to Cart</button>
+        <a href="#" class="btn btn-outline-secondary w-100">Quick View</a>
+       </div>
+    </div>
+  </div>
+</section>
+<section class="container my-5">
+   <p class="h4 text-center mb-5">Know Me More</p>
+
+     <div class="row">
+         <div class="col-md-7 me-auto">
+             <div class="accordion" id="accordionPanelsStayOpenExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true" aria-controls="panelsStayOpen-collapseOne">
+        Our Service (Accordion Bootstrap)
+      </button>
+    </h2>
+    <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+      <div class="accordion-body">
+        <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
+        Our Rules
+      </button>
+    </h2>
+    <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+      <div class="accordion-body">
+        <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+        Our History
+      </button>
+    </h2>
+    <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse">
+      <div class="accordion-body">
+        <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+<button class="btn btn-danger w-100 mt-5" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+  Click for More(Offcanvas Bootstrap)/Button with data-bs-target
+</button>
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasExampleLabel">Offcanvas</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div>
+      Some text as placeholder. In real life you can have the elements you have chosen. Like, text, images, lists, etc.
+    </div>
+    <div class="dropdown mt-3">
+      <button class="btn btn-danger dropdown-toggle" type="button" data-bs-toggle="dropdown">
+        Dropdown button
+      </button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Action</a></li>
+        <li><a class="dropdown-item" href="#">Another action</a></li>
+        <li><a class="dropdown-item" href="#">Something else here</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+</div>
+         </div>
+         <div class="col-md-4">
+             <img class="img-fluid" src="photo/6.jpg">
+         </div>
+     </div>
+</section>
+
+<section class="container my-4">
+   <p class="h4 mb-5">Shop By Brand </p>
+      <div class="row bg-white">
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/4.jpg">
+
+        </div>
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/small.jpg">
+
+        </div>
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/4.jpg">
+
+        </div>
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/small.jpg">
+
+        </div>
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/4.jpg">
+
+        </div>
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/4.jpg">
+
+        </div>
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/5.jpg">
+
+        </div>
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/4.jpg">
+
+        </div>
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/4.jpg">
+
+        </div>
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/4.jpg">
+
+        </div>
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/4.jpg">
+
+        </div>
+        <div class="col-md-2 border border-2 p-4 text-center">
+          <img class="img-fluid" src="photo/3.jpg">
+        </div>
+      </div>
+</section>
+
+
+
+
+<section class="container my-4">
+  <p class="h4 mb-5">Top Selling Products</p>
+    <div class="row">
+      <div class="col-md-5 me-auto">
+         <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-6">
+      <img src="photo/small.jpg" class="img-fluid rounded-start m-2" alt="...">
+    </div>
+    <div class="col-md-6">
+      <div class="card-body">
+         <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+        <p class="card-text"> This content is a little bit longer.This content is a little bit longer</p>
+        <div class="d-flex justify-content-between">
+          <span><s>$200</s></span>
+          <span>$ 100</span>
+        </div>
+        <button class="btn btn-danger mt-3">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+      </div>
+      <div class="col-md-5">
+         <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-6">
+      <img src="photo/small.jpg" class="img-fluid rounded-start m-2" alt="...">
+    </div>
+    <div class="col-md-6">
+      <div class="card-body">
+         <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+        <p class="card-text"> This content is a little bit longer.This content is a little bit longer</p>
+        <div class="d-flex justify-content-between">
+          <span><s>$200</s></span>
+          <span>$ 100</span>
+        </div>
+        <button class="btn btn-danger mt-3">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+      </div>
+
+
+            <div class="col-md-5 me-auto">
+         <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-6">
+      <img src="photo/small.jpg" class="img-fluid rounded-start m-2" alt="...">
+    </div>
+    <div class="col-md-6">
+      <div class="card-body">
+         <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+        <p class="card-text"> This content is a little bit longer.This content is a little bit longer</p>
+        <div class="d-flex justify-content-between">
+          <span><s>$200</s></span>
+          <span>$ 100</span>
+        </div>
+        <button class="btn btn-danger mt-3">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+      </div>
+
+
+
+            <div class="col-md-5">
+         <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-6">
+      <img src="photo/small.jpg" class="img-fluid rounded-start m-2" alt="...">
+    </div>
+    <div class="col-md-6">
+      <div class="card-body">
+         <span class="text-warning">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <i class="bi bi-star"></i> 
+            </span>
+        <p class="card-text"> This content is a little bit longer.This content is a little bit longer</p>
+        <div class="d-flex justify-content-between">
+          <span><s>$200</s></span>
+          <span>$ 100</span>
+        </div>
+        <button class="btn btn-danger mt-3">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+      </div>
+
+    </div>
+</section>
+<section class="container">
+  <p class="h4 text-primary text-center my-4"> Order Your Products</p>
+  <div class="row mb-5">
+    <div class="col-md-6 border border-5">
+      <form class="my-2 bg-white">
+      <div class="d-flex justify-content-between">
+       <div>
+        <label for="forName" class="form-label">Name</label>
+        <!--Id use kore label ar sathe akta link kora hoyece jate name a click korleyo select hoi-->
+        <input type="text" id="forName" placeholder="Write your full name" class="form-control">
+       </div>
+       <div>
+        <label for="forEmail" class="form-label">E-mail Address</label>
+        <input type="email" class="form-control" id="forEmail" placeholder="Write Your E-mail" >
+       </div>
+       </div>
+       <label for="streetAddress" class="form-label my-2"> Shipping Address</label>
+       <input type="text" id="streetAddress" placeholder="Street Address" class="form-control my-2">
+       <input type="text" placeholder="Street Address Line 2" class="form-control my-2">
+
+
+
+       <div class="d-flex justify-content-between">
+       <div class="col-md-5">
+        <input type="text" placeholder="City" class="form-control">
+       </div>
+       <div class="col-md-5">
+        <input type="text" class="form-control" placeholder="Region" >
+       </div>
+       </div>
+
+
+       <div class="d-flex justify-content-between">
+       <div class="col-md-5">
+        <input type="text" placeholder="Postal/Zip Code" class="form-control my-4">
+       </div>
+       <div class="col-md-5">
+         <select class="form-select my-4">
+          <option selected>Your Country</option>
+          <option value="1">Bangladesh</option>
+          <option value="2">Pakistan</option>
+          <option value="3">America</option>
+          <option value="4">Maldip</option>
+         </select>
+       </div>
+       </div>
+       <div>
+        <label class="form-label" for="forTextArea">Write My Any Message</label>
+        <textarea class="form-control" id="forTextArea" rows="3"> Text</textarea>
+       </div>
+       <button class="btn btn-outline-primary w-100 mt-4">Press for Confirm</button>
+    </div>
+  </form>
+    <div class="col-md-6">
+        <img src="photo/small.jpg" class="img-fluid" alt="">
+    </div>
+  </div>
+</section>
+</main>
+<footer class="container">
+<div class="h2 text-warning text-center">BT Shop</div>
+<hr class="border border-2 border-black">
+<div class="row my-3">
+  <div class="col-md-3">
+    <p class="h4 mb-4">About Us</p>
+    <p> Lorem sunt aliquam asperiores eveniet nobis rem inventore soluta blanditiis!</p>
+  </div>
+    <div class="col-md-3">
+    <p class="h4 mb-4">Feature</p>
+    <p><a href="#" class="text-decoration-none">About Us</a></p>
+    <p></p><a href="#" class="text-decoration-none">Best Products</a></p>
+    <p></p><a href="#" class="text-decoration-none">Terms & Condition</a></p>
+  </div>
+
+      <div class="col-md-3">
+    <p class="h4 mb-4">General Links</p>
+    <p><a href="#" class="text-decoration-none">Blog</a></p>
+    <p></p><a href="#" class="text-decoration-none">Traking Orders</a></p>
+    <p></p><a href="#" class="text-decoration-none">Become Seller </a></p>
+  </div>
+
+      <div class="col-md-3">
+    <p class="h4 mb-4">Helpful</p>
+    <p><a href="#" class="text-decoration-none">Flash Sale</a></p>
+    <p></p><a href="#" class="text-decoration-none">FAQ</a></p>
+    <p></p><a href="#" class="text-decoration-none"> Support </a></p>
+  </div>
+</div>
+<hr class="border border-2 border-black mb-5">
+<div class="text-center mb-5">
+  &copy; copyright ||2023
+</div>
+</footer>
+<!--Bootsrap JS cdn link-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
